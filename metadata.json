@@ -1,0 +1,6 @@
+{
+  "name": "Noxsz",
+  "description": "Asistente de inteligencia artificial rápido para chat, generación de imágenes, scripts de Roblox Studio y revisión, corrección y envío de archivos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

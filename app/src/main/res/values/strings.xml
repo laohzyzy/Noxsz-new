@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Noxsz</string>
+    <string name="new_chat">Nuevo chat</string>
+    <string name="mode_chat">Chat</string>
+    <string name="mode_image">Imagen</string>
+    <string name="mode_roblox">Roblox</string>
+    <string name="mode_files">Archivo</string>
+    <string name="speed_fast">Rápido</string>
+    <string name="speed_deep">Profundo</string>
+    <string name="composer_hint">Escribe algo para Noxsz…</string>
+    <string name="composer_hint_image">Describe la imagen que quieres crear…</string>
+    <string name="composer_hint_roblox">Describe el script de Roblox Studio…</string>
+    <string name="composer_hint_files">Pide revisar, corregir o mejorar el archivo…</string>
+    <string name="attach_file">Adjuntar archivo</string>
+    <string name="attach_image">Elegir imagen</string>
+    <string name="send_message">Enviar</string>
+    <string name="stop_generation">Detener</string>
+    <string name="view_file">Ver archivo</string>
+    <string name="save_file">Guardar</string>
+    <string name="share_file">Compartir</string>
+    <string name="copy_text">Copiar</string>
+    <string name="history_title">Conversaciones</string>
+    <string name="empty_history">Tus chats recientes aparecerán aquí</string>
+    <string name="toggle_theme">Cambiar tema</string>
+    <string name="close_label">Cerrar</string>
+    <string name="open_menu">Abrir menú</string>
+    <string name="generating_image">Creando imagen en alta calidad (puede tardar 30–60 s)…</string>
+    <string name="thinking_fast">Noxsz está respondiendo…</string>
+    <string name="thinking_deep">Noxsz está analizando a fondo…</string>
+</resources>
